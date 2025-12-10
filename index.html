@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nievl | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <canvas id="bg-canvas"></canvas>
+  <div id="app">
+    <header class="header container">
+      <div class="logo">nievl<span class="text-accent">.site</span></div>
+    </header>
+
+    <main>
+      <section id="hero" class="container">
+        <div class="hero-content">
+          <h1 class="hero-title">
+            <span class="split-target">Halo, Aku</span> <span class="text-accent split-target">Nievl.</span>
+            <br>
+            <span class="hero-subtitle">Bikin Pengalaman Web yang <span class="gokil-text">Gokil</span></span>
+          </h1>
+          <p class="hero-desc">
+            Aku mengubah ide menjadi situs dinamis <br> yang elegan sampai premium dan ngebut.
+            <br>Cek karya-karyaku di bawah ini.
+          </p>
+          <div class="hero-cta">
+            <a href="#projects" class="btn">Lihat Proyek</a>
+            <a href="#contact" class="btn btn-outline">Kontak Aku</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="container">
+        <h2 class="section-title"><span class="text-accent">Proyek</span> Terbaruku</h2>
+        <div class="projects-grid">
+          <!-- Project Card 1: Moonfly -->
+          <article class="project-card">
+            <div class="card-content">
+              <span class="card-domain">JavaScript</span>
+              <h3 class="card-title">Moonfly</h3>
+              <p class="card-desc">Chrome extension revolusioner dengan desain glassmorphism untuk manajemen bookmark.</p>
+              <a href="https://github.com/Mighty-Nievl/Moonfly" target="_blank" class="btn-link">Lihat Repo &rarr;</a>
+            </div>
+            <div class="card-bg"></div>
+          </article>
+
+          <!-- Project Card 2: Simulasi UPA -->
+          <article class="project-card">
+            <div class="card-content">
+              <span class="card-domain">TypeScript</span>
+              <h3 class="card-title">Simulasi UPA</h3>
+              <p class="card-desc">Sistem pembelajaran gamifikasi untuk Ujian Profesi Advokat.</p>
+              <a href="https://github.com/Mighty-Nievl/simulasiUPA_all_inclusive_vercel" target="_blank" class="btn-link">Lihat Repo &rarr;</a>
+            </div>
+            <div class="card-bg"></div>
+          </article>
+
+          <!-- Project Card 3: nuxt-supplier -->
+          <article class="project-card">
+            <div class="card-content">
+              <span class="card-domain">TypeScript</span>
+              <h3 class="card-title">nuxt-supplier</h3>
+              <p class="card-desc">Platform Sistem Manajemen Supplier modern dibangun dengan Nuxt & Vue.</p>
+              <a href="https://github.com/Mighty-Nievl/nuxt-supplier" target="_blank" class="btn-link">Lihat Repo &rarr;</a>
+            </div>
+            <div class="card-bg"></div>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="container">
+        <div class="contact-content">
+          <h2 class="section-title">Yuk <span class="text-accent">Ngobrol</span></h2>
+          <p class="contact-text">
+            Siap buat mulai proyek gokil atau cuma mau diskusi ide?
+            <br>Hubungi aku dan ayo bikin sesuatu yang keren bareng.
+          </p>
+          <div class="social-links">
+            <a href="https://github.com/Mighty-Nievl" target="_blank" class="social-link">GitHub</a>
+            <a href="mailto:contact@nievl.site" class="social-link">Email</a>
+            <a href="#" class="social-link">Twitter</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-inner">
+        <p>&copy; 2025 Nievl. Dibuat dengan <span class="text-accent">Vite</span> & <span
+            class="text-accent">GSAP</span>.</p>
+      </div>
+    </footer>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
