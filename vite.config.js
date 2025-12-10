@@ -1,8 +1,8 @@
 export default {
   base: './',
-  root: 'src',
+  // root: 'src', // Logic error: index.html is in root, not src
   build: {
-    outDir: '../dist',
-    emptyOutDir: true /* clears output directory */
+    outDir: 'dist', // Logic error: was ../dist relative to src
+    emptyOutDir: true
   }
 }
